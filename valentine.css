@@ -1,0 +1,60 @@
+body {
+    background-color: rgb(255, 138, 158);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#container {
+    height: 400px;
+    width: 500px;
+    min-width: 120px;
+    min-height: 250px;
+    border-radius: 7px;
+    border: none;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.ButtonYes, .ButtonNo {
+    height: 60px;
+    width:80px;
+    border: 2px solid black;
+    font-size: 14px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 4px;
+    color: black;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    font-size: 22px;
+}
+
+.ButtonYes {
+    background-color: rgb(36, 164, 60);
+}
+
+.ButtonNo {
+    background-color: rgb(216, 49, 49);
+}
+
+.ButtonYes:hover, .ButtonNo:hover {
+    transform: scale(1.15); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.ButtonYes:active, .ButtonNo:active {
+    transform: scale(1.05);
+}

@@ -1,0 +1,47 @@
+cat << 'EOF' > index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine</title>
+    <link rel="stylesheet" href="valentine.css">
+</head>
+<body>
+
+<div id="container">
+    <h2 id="heading">Will you be my Valentine?</h2>
+    
+    <img id="celebrationImg" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Y1bWR6dzZqY2JtOHF4d252OWM3OXBpdXF0NndnMzM2N3JldWZ2eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26hpKMT73iCHmg3VC/giphy.gif" alt="Happy Celebration" style="display: none; width: 200px; height: auto; margin-top: 15px;">
+    
+    <div class="button-group">
+        <button class="ButtonYes">Yes</button>
+        <button class="ButtonNo">No</button>
+    </div>
+</div>
+
+<script>
+    const buttonNo = document.querySelector('.ButtonNo');
+    const buttonYes = document.querySelector('.ButtonYes');
+    const celebrationImg = document.getElementById('celebrationImg');
+    const heading = document.getElementById('heading');
+    const buttonGroup = document.querySelector('.button-group');
+
+    function hoverButton() {
+        const randomX = Math.floor(Math.random() * 300) - 150;
+        const randomY = Math.floor(Math.random() * 300) - 150;
+
+        buttonNo.style.transform = `translate(${randomX}px, ${randomY}px)`;
+    }
+
+    buttonNo.addEventListener('mouseenter', hoverButton);
+
+    buttonYes.addEventListener('click', () => {
+        celebrationImg.style.display = 'block';
+        heading.textContent = "Yay! ❤️";
+        buttonGroup.style.display = 'none';
+    });
+</script>
+
+</body>
+</html>
